@@ -40,3 +40,5 @@ Essa é documentação do Plugin, nela será explicado como funciona o plugin e 
 
 * `Error` send_data(instruction: Dictionary)
 > Esse método vai enviar uma nova instrução ao DualSenseX.
+
+> * `instruction` : Nova instrução.
