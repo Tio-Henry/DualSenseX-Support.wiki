@@ -33,4 +33,12 @@ This is the plugin documentation, explaining how the plugin works and detailing 
 > * `device` : Controller ID;
 > * `state` : LED state (ON, PULSE, OFF).
 
-* `Error` reset_setting_*
+* `Error` reset_settings(device: int)
+> This method requests to restore the controller profile to its default settings.
+
+> * `device` : Controller ID.
+
+* `Error` send_data(instruction: Dictionary)
+> This method sends a new instruction to DualSenseX.
+
+> * `instruction` : New instruction.
